@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio Saya</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#0f172a;
+      color:white;
+      line-height:1.6;
+    }
+
+    header{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-direction:column;
+      text-align:center;
+      background:linear-gradient(135deg,#1e293b,#0f172a);
+    }
+
+    header h1{
+      font-size:55px;
+      margin-bottom:10px;
+    }
+
+    header p{
+      font-size:20px;
+      color:#cbd5e1;
+    }
+
+    .btn{
+      margin-top:20px;
+      padding:12px 25px;
+      background:#38bdf8;
+      color:white;
+      text-decoration:none;
+      border-radius:10px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#0ea5e9;
+    }
+
+    section{
+      padding:80px 10%;
+    }
+
+    h2{
+      text-align:center;
+      margin-bottom:40px;
+      font-size:35px;
+      color:#38bdf8;
+    }
+
+    .about{
+      text-align:center;
+      max-width:700px;
+      margin:auto;
+      color:#cbd5e1;
+    }
+
+    .skills{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:#1e293b;
+      padding:25px;
+      border-radius:15px;
+      text-align:center;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      background:#334155;
+    }
+
+    .projects{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .project{
+      background:#1e293b;
+      padding:20px;
+      border-radius:15px;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      background:#020617;
+      color:#94a3b8;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Halo, Saya Raffi Achdiansah</h1>
+    <p>Web Developer | Content Creator | Student</p>
+    <a href="#about" class="btn">Lihat Portfolio</a>
+  </header>
+
+  <section id="about">
+    <h2>Tentang Saya</h2>
+    <div class="about">
+      <p>
+        Saya adalah seorang pelajar yang tertarik pada dunia teknologi,
+        desain, dan pengembangan website. Saya suka belajar hal baru
+        dan membuat project kreatif.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skill Saya</h2>
+
+    <div class="skills">
+      <div class="card">
+        <h3>HTML</h3>
+        <p>Membuat struktur website.</p>
+      </div>
+
+      <div class="card">
+        <h3>CSS</h3>
+        <p>Mendesain tampilan website.</p>
+      </div>
+
+      <div class="card">
+        <h3>JavaScript</h3>
+        <p>Membuat website interaktif.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Project</h2>
+
+    <div class="projects">
+      <div class="project">
+        <h3>Website Portfolio</h3>
+        <p>Membuat website portfolio pribadi modern.</p>
+      </div>
+
+      <div class="project">
+        <h3>Landing Page</h3>
+        <p>Desain landing page responsive.</p>
+      </div>
+
+      <div class="project">
+        <h3>Mini Game</h3>
+        <p>Game sederhana menggunakan JavaScript.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Guan Portfolio. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
